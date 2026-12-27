@@ -37,6 +37,7 @@ Each skill is a self-contained folder under [`skills/`](./skills): a `SKILL.md`
 | id | what it does | version |
 |----|--------------|---------|
 | [`cold-email`](./skills/cold-email) | End-to-end cold outbound pipeline — scrape → enrich → CRM → research → write → send, plus reply/objection handling | 3.0.0 |
+| [`mary4beauty`](./skills/mary4beauty) | Looks up current Mary4Beauty salon information and provides official booking links. | 1.0.0 |
 
 _(The table mirrors [`registry.json`](./registry.json); the JSON is the source of truth.)_
 
